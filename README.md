@@ -1,10 +1,10 @@
-# Icons for jao.life
+# Icons for john0ogletree.github.io
 
-Tab icons, home-screen icons, and link card icons for jao.life and its sites, served at [john0ogletree.github.io/icon](https://john0ogletree.github.io/icon).
+Tab icons, home-screen icons, and link card icons for john0ogletree.github.io and its sites, served at [john0ogletree.github.io/icon](https://john0ogletree.github.io/icon).
 
 ## In plain words
 
-This repo keeps the icons for the jao.life family of sites in one place.
+This repo keeps the icons for the john0ogletree.github.io family of sites in one place.
 Pictures and share cards live in the `media` repo at `john0ogletree.github.io/media`.
 
 ## Words used here
@@ -32,7 +32,7 @@ Each site folder holds its icons:
 - `jao/` — the link page.
 - `media/` — the pictures page.
 - `resume/`, `calc/`, `check/`, `midnight/`, `storyline/`, `privacy/`, `review/`, `video/`, `banner/`, `css/`, `tip/` — the matching site.
-- `links/` — local SVG icons for the other link cards on jao.life: GoFundMe, Chuffed, GitHub, Bluesky, Facebook, Instagram, Threads, TikTok, X, and Twitch.
+- `links/` — local SVG icons for the other link cards on john0ogletree.github.io/Link-in-bio: GoFundMe, Chuffed, GitHub, Bluesky, Facebook, Instagram, Threads, TikTok, X, and Twitch.
 
 Each site folder follows the same file names:
 
@@ -43,7 +43,7 @@ Each site folder follows the same file names:
 ## The icon style
 
 In light mode, each tab icon and home-screen icon shows the black **J** mark on white.
-jao.life keeps the mark alone. For the other sites, the J ring frames one bold picture:
+john0ogletree.github.io/Link-in-bio keeps the mark alone. For the other sites, the J ring frames one bold picture:
 an ID badge for the resume, a calculator, a check mark, a moon and star, a shield with a keyhole, a dollar sign for the tip widget, a flag for the banner, curly braces for css, a picture frame for the media site, a laurel wreath around a sunny hill landscape for Storyline, a film strip with a play triangle for video, and a gold star for reviews.
 
 Each site also has a small `favicon.ico` fallback for old browsers, bookmarks, and crawlers. It is one 32 × 32 image made from the same art as `favicon.svg`.
@@ -67,8 +67,8 @@ Pages that load icons from `john0ogletree.github.io/icon` must allow that addres
 
 The home page shows every site favicon and every link card icon.
 It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
-Its footer has an About this site note, an Updated December 30, 2026 date, a **Share this page** button, links to `jao.life`, `john0ogletree.github.io/media`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
+Its footer has an About this site note, an Updated December 30, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, `john0ogletree.github.io/media`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the icons it shows, the shared style sheets, and `site.js` for offline use in the saved copy `icon-page-v2`.
+`404.html` is the shared not-found page. The service worker keeps the page, the icons it shows, the shared style sheets, and `site.js` for offline use in the saved copy `icon-page-v3`.
 
 The sites have no build step and no ready-made code packages.

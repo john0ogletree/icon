@@ -2,7 +2,7 @@
 // The page loads its style sheets from css.jao.life, so the worker keeps them
 // with the page and the icons it shows.
 
-const CACHE = 'icon-page-v2';
+const CACHE = 'icon-page-v3';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';

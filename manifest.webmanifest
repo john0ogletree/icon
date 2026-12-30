@@ -1,7 +1,7 @@
 {
-  "name": "Icons — jao.life",
+  "name": "Icons — john0ogletree.github.io/icon",
   "short_name": "Icons",
-  "description": "Tab icons, home-screen icons, and link card icons for jao.life and its sites.",
+  "description": "Tab icons, home-screen icons, and link card icons for john0ogletree.github.io and its sites.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
