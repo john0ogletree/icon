@@ -5,13 +5,13 @@ Tab icons, home-screen icons, and link card icons for john0ogletree.github.io an
 ## In plain words
 
 This repo keeps the icons for the john0ogletree.github.io family of sites in one place.
-Pictures and share cards live in the `media` repo at `john0ogletree.github.io/media`.
+Pictures and share cards are listed in the `media` gallery at `john0ogletree.github.io/media`; each picture is in its own single-file repo under `john0ogletree.github.io`.
 
 ## Words used here
 
 - **Tab icon (favicon):** the small picture in a browser tab.
 - **Home-screen icon:** the picture on a phone home screen.
-- **Share card:** the picture shown when a link is shared. Share cards live at `john0ogletree.github.io/media`.
+- **Share card:** the picture shown when a link is shared. Share cards live in single-image repos under `john0ogletree.github.io` and are listed at `john0ogletree.github.io/media`.
 - **Web manifest:** a small setup file. It gives a site a name, colours, and icons, and lets a visitor add it to a phone home screen.
 - **Service worker:** a small helper that saves copies of the site's files in the browser for offline use.
 - **Style sheet:** a file that tells web pages how to look.

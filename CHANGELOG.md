@@ -4,6 +4,10 @@ Notable changes to icon.jao.life. Dates and times are Eastern Time (Augusta, Geo
 
 ## 2026-12-30
 
+### 16:31 ET
+
+- Update README to say pictures and share cards are in single-file repos listed at the Pictures page.
+
 ### 15:00 ET
 
 - Update the remaining jao.life code comments to use the GitHub Pages addresses.
