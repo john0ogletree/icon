@@ -2,20 +2,20 @@
   "name": "Icons — jao.life",
   "short_name": "Icons",
   "description": "Tab icons, home-screen icons, and link card icons for jao.life and its sites.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0a0a0a",
   "theme_color": "#0a0a0a",
   "icons": [
     {
-      "src": "https://icon.jao.life/icon-192.png",
+      "src": "https://john0ogletree.github.io/icon/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "https://icon.jao.life/icon-512.png",
+      "src": "https://john0ogletree.github.io/icon/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

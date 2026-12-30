@@ -1,17 +1,17 @@
 # Icons for jao.life
 
-Tab icons, home-screen icons, and link card icons for jao.life and its sites, served at [icon.jao.life](https://icon.jao.life).
+Tab icons, home-screen icons, and link card icons for jao.life and its sites, served at [john0ogletree.github.io/icon](https://john0ogletree.github.io/icon).
 
 ## In plain words
 
 This repo keeps the icons for the jao.life family of sites in one place.
-Pictures and share cards live in the `media` repo at `media.jao.life`.
+Pictures and share cards live in the `media` repo at `john0ogletree.github.io/media`.
 
 ## Words used here
 
 - **Tab icon (favicon):** the small picture in a browser tab.
 - **Home-screen icon:** the picture on a phone home screen.
-- **Share card:** the picture shown when a link is shared. Share cards live at `media.jao.life`.
+- **Share card:** the picture shown when a link is shared. Share cards live at `john0ogletree.github.io/media`.
 - **Web manifest:** a small setup file. It gives a site a name, colours, and icons, and lets a visitor add it to a phone home screen.
 - **Service worker:** a small helper that saves copies of the site's files in the browser for offline use.
 - **Style sheet:** a file that tells web pages how to look.
@@ -22,7 +22,7 @@ Pictures and share cards live in the `media` repo at `media.jao.life`.
 
 ## What is here
 
-The files in the main folder are for icon.jao.life itself:
+The files in the main folder are for john0ogletree.github.io/icon itself:
 
 - `favicon.svg`, `favicon.ico` — the tab icon and its small fallback.
 - `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — the home-screen icons (the last one is for iPhone and iPad).
@@ -57,18 +57,18 @@ GitHub, Facebook, Bluesky, Instagram, Threads, TikTok, X, and Twitch show the J 
 
 Load an icon by its address, for example:
 
-- `https://icon.jao.life/jao/favicon.svg`
-- `https://icon.jao.life/calc/icon-192.png`
-- `https://icon.jao.life/links/github.svg`
+- `https://john0ogletree.github.io/icon/jao/favicon.svg`
+- `https://john0ogletree.github.io/icon/calc/icon-192.png`
+- `https://john0ogletree.github.io/icon/links/github.svg`
 
-Pages that load icons from `icon.jao.life` must allow that address in their content security policy `img-src` rule.
+Pages that load icons from `john0ogletree.github.io/icon` must allow that address in their content security policy `img-src` rule.
 
 ## The page
 
 The home page shows every site favicon and every link card icon.
-It loads the style sheets `kernel.css` and `media.css` from `css.jao.life` and the shared helper script `site.js?v=1` from `js.jao.life`.
-Its footer has an About this site note, an Updated December 30, 2026 date, a **Share this page** button, links to `jao.life`, `media.jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
+It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
+Its footer has an About this site note, an Updated December 30, 2026 date, a **Share this page** button, links to `jao.life`, `john0ogletree.github.io/media`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the icons it shows, the shared style sheets, and `site.js` for offline use in the saved copy `icon-page-v1`.
+`404.html` is the shared not-found page. The service worker keeps the page, the icons it shows, the shared style sheets, and `site.js` for offline use in the saved copy `icon-page-v2`.
 
 The sites have no build step and no ready-made code packages.

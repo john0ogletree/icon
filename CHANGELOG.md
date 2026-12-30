@@ -4,6 +4,10 @@ Notable changes to icon.jao.life. Dates and times are Eastern Time (Augusta, Geo
 
 ## 2026-12-30
 
+### 13:51 ET
+
+- Move the icons page and icon files to `https://john0ogletree.github.io/icon/`, remove the custom domain and CNAME file, update links and the manifest, and bump the saved copy to `icon-page-v2`.
+
 ### 12:43 ET
 
 - Create the icon repository at icon.jao.life. Move the tab icons, home-screen icons, and link card icons here from the media repository. Add the icons page, web manifest, offline helper, README, and changelog.
