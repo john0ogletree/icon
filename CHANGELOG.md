@@ -2,6 +2,12 @@
 
 Notable changes to icon.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-31
+
+### 15:45 ET
+
+- Add the Minesweeper icons (`minesweeper/`), list them on the icons page, add them to the offline files, and bump the saved copy to `icon-page-v4`.
+
 ## 2026-12-30
 
 ### 16:31 ET
