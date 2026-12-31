@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#ffffff"] { fill: #0a0a0a; }
+      [fill="#000000"] { fill: #ffffff; }
+      [stroke="#000000"] { stroke: #ffffff; }
+      [stroke="#ffffff"] { stroke: #0a0a0a; }
+    }
+  </style>
+  <rect width="64" height="64" fill="#ffffff"/>
+  <path d="M 28.28 42.6 A 18.5 18.5 0 1 1 39.72 42.6" fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="butt"/>
+  <path d="M 34 41.5 V 49.5 C 34 53.3 31.2 55.8 27.2 55.8 H 13.5" fill="none" stroke="#000000" stroke-width="5.2" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M 26.2 32.6 C 25.6 29 28.6 27.2 31 28.4 C 33.6 29.7 33.6 32.8 36.4 32.6 C 39.2 32.4 40.2 29.4 38.4 27.2" fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="37.4" cy="23.2" r="3.5" fill="#000000"/>
+  <circle cx="38.5" cy="22.2" r="1.15" fill="#ffffff"/>
+  <path d="M 39.8 25.4 L 42.6 26.8 M 41.2 26.1 L 43.4 25.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
