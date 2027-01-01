@@ -4,6 +4,10 @@ Notable changes to icon.jao.life. Dates and times are Eastern Time (Augusta, Geo
 
 ## 2026-12-31
 
+### 22:20 ET
+
+- Add the 2048 icons (`2048/`), list them on the icons page, add them to the offline files, and bump the saved copy to `icon-page-v6`.
+
 ### 18:25 ET
 
 - Add the Snake icons (`snake/`), list them on the icons page, add them to the offline files, and bump the saved copy to `icon-page-v5`.
