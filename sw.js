@@ -2,7 +2,7 @@
 // The page loads its style sheets from john0ogletree.github.io/css, so the worker keeps them
 // with the page and the icons it shows.
 
-const CACHE = 'icon-page-v6';
+const CACHE = 'icon-page-v7';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
@@ -95,6 +95,11 @@ const FILES = [
   './2048/icon-192.png',
   './2048/icon-512.png',
   './2048/apple-touch-icon.png',
+  './markdown/favicon.svg',
+  './markdown/favicon.ico',
+  './markdown/icon-192.png',
+  './markdown/icon-512.png',
+  './markdown/apple-touch-icon.png',
   './links/gofundme.svg',
   './links/chuffed.svg',
   './links/github.svg',

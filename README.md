@@ -31,7 +31,7 @@ Each site folder holds its icons:
 
 - `jao/` — the link page.
 - `media/` — the pictures page.
-- `resume/`, `calc/`, `check/`, `midnight/`, `minesweeper/`, `snake/`, `2048/`, `storyline/`, `privacy/`, `review/`, `video/`, `banner/`, `css/`, `tip/` — the matching site.
+- `resume/`, `calc/`, `check/`, `midnight/`, `minesweeper/`, `snake/`, `2048/`, `markdown/`, `storyline/`, `privacy/`, `review/`, `video/`, `banner/`, `css/`, `tip/` — the matching site.
 - `links/` — local SVG icons for the other link cards on john0ogletree.github.io/Link-in-bio: GoFundMe, Chuffed, GitHub, Bluesky, Facebook, Instagram, Threads, TikTok, X, and Twitch.
 
 Each site folder follows the same file names:
@@ -44,7 +44,7 @@ Each site folder follows the same file names:
 
 In light mode, each tab icon and home-screen icon shows the black **J** mark on white.
 john0ogletree.github.io/Link-in-bio keeps the mark alone. For the other sites, the J ring frames one bold picture:
-an ID badge for the resume, a calculator, a check mark, a moon and star, a shield with a keyhole, a dollar sign for the tip widget, a flag for the banner, curly braces for css, a picture frame for the media site, a laurel wreath around a sunny hill landscape for Storyline, a film strip with a play triangle for video, a gold star for reviews, a mine with sparks for Minesweeper, a snake for Snake, and a grid of four tiles for 2048.
+an ID badge for the resume, a calculator, a check mark, a moon and star, a shield with a keyhole, a dollar sign for the tip widget, a flag for the banner, curly braces for css, a picture frame for the media site, a laurel wreath around a sunny hill landscape for Storyline, a film strip with a play triangle for video, a gold star for reviews, a mine with sparks for Minesweeper, a snake for Snake, a grid of four tiles for 2048, and a Markdown badge with an M and a down arrow for Markdown Preview.
 
 Each site also has a small `favicon.ico` fallback for old browsers, bookmarks, and crawlers. It is one 32 × 32 image made from the same art as `favicon.svg`.
 Each `favicon.svg` follows the light or dark setting of the device. In dark mode the tile turns near-black (`#0a0a0a`) and the ring turns white. The coloured picture in the Storyline icon keeps its colours.

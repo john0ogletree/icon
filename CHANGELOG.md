@@ -2,6 +2,12 @@
 
 Notable changes to icon.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2027-01-01
+
+### 16:00 ET
+
+- Add the Markdown Preview icons (`markdown/`), list them on the icons page, add them to the offline files, and bump the saved copy to `icon-page-v7`.
+
 ## 2026-12-31
 
 ### 22:20 ET
