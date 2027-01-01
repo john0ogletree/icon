@@ -4,6 +4,10 @@ Notable changes to icon.jao.life. Dates and times are Eastern Time (Augusta, Geo
 
 ## 2027-01-01
 
+### 17:30 ET
+
+- Add the shared search box from `search.embed.js`; it filters the icon cards. Bump the saved copy to `icon-page-v8`.
+
 ### 16:00 ET
 
 - Add the Markdown Preview icons (`markdown/`), list them on the icons page, add them to the offline files, and bump the saved copy to `icon-page-v7`.

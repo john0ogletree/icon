@@ -2,7 +2,7 @@
 // The page loads its style sheets from john0ogletree.github.io/css, so the worker keeps them
 // with the page and the icons it shows.
 
-const CACHE = 'icon-page-v7';
+const CACHE = 'icon-page-v8';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/media.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';

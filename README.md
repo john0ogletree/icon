@@ -67,8 +67,9 @@ Pages that load icons from `john0ogletree.github.io/icon` must allow that addres
 
 The home page shows every site favicon and every link card icon.
 It loads the style sheets `kernel.css` and `media.css` from `john0ogletree.github.io/css` and the shared helper script `site.js?v=1` from `john0ogletree.github.io/js`.
+It also loads the shared search box script `search.embed.js` from `john0ogletree.github.io/search`; the search box filters the icon cards as you type.
 Its footer has an About this site note, an Updated December 31, 2026 date, a **Share this page** button, links to `john0ogletree.github.io/Link-in-bio`, `john0ogletree.github.io/media`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme buttons.
 
-`404.html` is the shared not-found page. The service worker keeps the page, the icons it shows, the shared style sheets, and `site.js` for offline use in the saved copy `icon-page-v4`.
+`404.html` is the shared not-found page. The service worker keeps the page, the icons it shows, the shared style sheets, and `site.js` for offline use in the saved copy `icon-page-v8`.
 
 The sites have no build step and no ready-made code packages.
